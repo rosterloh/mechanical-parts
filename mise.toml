@@ -4,7 +4,7 @@ python = "3.15"
 ruff = "0.17.1"
 
 [tools."github:tangency-labs/solidcraft"]
-version = "0.51.2"
+version = "0.57.0"
 
 # Linux and Windows releases bundle the CLI with the app; macOS has a CLI-only zip.
 # [0-9] skips the CLI-only solidcraft-cli-* archives (0.51.2+) so Linux keeps the app.

@@ -175,9 +175,9 @@ results += [
         "s3 lid posts",
         f"({dv('S3Base', 's3:channel', 's3:posts'):.0f})",
     ),
-    # the two posts by the pod have their holes break into the channel walls
+    # the two posts by the pod have their holes break into the channel walls; 1e-9: exact kernels land on the bound
     true(
-        -n_post * math.pi * (s3["post_hole_d"] / 2) ** 2 * post_h
+        -n_post * math.pi * (s3["post_hole_d"] / 2) ** 2 * post_h * (1 + 1e-9)
         <= dv("S3Base", "s3:posts", "s3:post_holes")
         < -0.95 * n_post * math.pi * (s3["post_hole_d"] / 2) ** 2 * post_h,
         "s3 insert holes in the lid posts",
