@@ -18,3 +18,9 @@ docs/superpowers/
 
 # SolidCraft app: lock beside an open design
 .~*.lock
+
+# Printables remix STEP for framework-mainboard-case: licence unknown, kept local (see its README)
+framework-mainboard-case/units/improved-case-v5.step
+# its printed parts are that model's geometry too; only the render is committed
+framework-mainboard-case/out/*.stl
+framework-mainboard-case/out/*.step
