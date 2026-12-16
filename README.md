@@ -11,6 +11,7 @@ its README covers what it holds, what to buy, how to print and assemble it, and 
 - [Protective-stop E-stop remote, ESP32-S3 and ESP32-P4 variants](protective-stop-remote/README.md)
 - [Prusa Core One camera case, ESP32-CAM and DFR1154](prusa-core-one-camera/README.md)
 - [Framework Laptop 13 mainboard desk case](framework-mainboard-case/README.md)
+- [reBot B601-RS dual-arm power and control on a Vention pedestal](rebot-dual-arm-psu/README.md) (rig context only so far)
 
 ## Building
 
@@ -28,5 +29,5 @@ Each part's outputs land in `<part>/out/`: STL and STEP to print, and the render
 `SOLIDCRAFT_CLI` overrides which solidcraft-cli is used.
 
 `vendor/` holds supplier CAD shared between parts (e.g. the RS PRO 264-7862 profile STEP, from RS via TraceParts);
-it appears in renders for context and is never exported. The Waveshare board STEP (27 MB) is in Git LFS: run
+it appears in renders for context and is never exported. The Waveshare board STEP (27 MB) and the STEPs in `rebot-dual-arm-psu/units/` are in Git LFS: run
 `git lfs install` before cloning, or `git lfs pull` after.
